@@ -155,14 +155,4 @@ And as a final thought, if we keep in mind that scientists haven't made unicorns
 
 Oatzy.
 
-*Bonus* - various photoshops of 'real' Pokémon:
-
-<object height="385" width="480">
-
-<param name="movie" value="http://www.youtube.com/v/cnV4qPo57kA?fs=1&amp;hl=en_US"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param>
-
-<embed src="http://www.youtube.com/v/cnV4qPo57kA?fs=1&amp;hl=en_US" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="480" height="385">
-
-</embed>
-
-</object>
+*Bonus* - various [photoshops of 'real' Pokémon](http://www.youtube.com/v/cnV4qPo57kA)

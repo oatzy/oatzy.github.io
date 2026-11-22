@@ -24,15 +24,7 @@ Beginning with..!
 
 **Frequently Asked Questions About Time Travel**
 
-<object height="340" width="560">
-
-<param name="movie" value="http://www.youtube.com/v/WBV340x3GcA?fs=1&amp;hl=en_US"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param>
-
-<embed src="http://www.youtube.com/v/WBV340x3GcA?fs=1&amp;hl=en_US" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="560" height="340">
-
-</embed>
-
-</object>
+[[IMDB](https://www.imdb.com/title/tt0910554/)]
 
 What *Shaun of the Dead* is to zombies, *FAQ about Time Travel* is to, well, time travel. And the comparison is obvious and no doubt one that's been used numerous times before (including in the trailer). But, it does capture the general style and feel of the film quite well. It's that quirky, off-beat, British humor we've all grown to know and love (unless you haven't).
 
@@ -52,15 +44,7 @@ I wouldn't buy it on DVD (unless I were feeling particularly impulsive). But odd
 
 **The Imaginarium of Dr Parnassus**
 
-<object height="344" width="425">
-
-<param name="movie" value="http://www.youtube.com/v/Mi83A8ZgU_M?fs=1&amp;hl=en_US&amp;hd=1"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param>
-
-<embed src="http://www.youtube.com/v/Mi83A8ZgU_M?fs=1&amp;hl=en_US&amp;hd=1" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="425" height="344">
-
-</embed>
-
-</object>
+[[IMDB](https://www.imdb.com/title/tt1054606)]
 
 *Heath Ledger*'s last film. Which is a shame, because he was damn good in it! *Johnny Depp* was similarly on form; *Jude Law* and *Collin Farrell*, nothing special. And *Lily Cole* was surprisingly not crap!
 
@@ -110,15 +94,7 @@ And finally
 
 **Mr Nobody**
 
-<object height="340" width="560">
-
-<param name="movie" value="http://www.youtube.com/v/3ip9dXtsmzU?fs=1&amp;hl=en_US"></param><param name="allowFullScreen" value="true"></param><param name="allowscriptaccess" value="always"></param>
-
-<embed src="http://www.youtube.com/v/3ip9dXtsmzU?fs=1&amp;hl=en_US" type="application/x-shockwave-flash" allowscriptaccess="always" allowfullscreen="true" width="560" height="340">
-
-</embed>
-
-</object>
+[[IMDB](https://www.imdb.com/title/tt0485947)]
 
 My new favourite film. Why, oh why aren't you available outside of France yet? Over a year ago I saw a trailer for it on the *Empire* website and I've been waiting ever since. Anyway, I did finally get to watch it. And wow!
 
