@@ -23,7 +23,7 @@ First of all, following a few recent new follows, here's the revised [introducti
 
 [![](/images/more-twitter-insights/Twitter-Intros.png)](/images/more-twitter-insights/Twitter-Intros.png)
 
-[Click to enlarge. Interactive version [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/twitter-introductions-v2).]
+[Click to enlarge.]
 
 Main new thing going on is that some of the chains are getting longer. Also I put in some of the people I missed out last time (for clarity), just so it's more complete.
 
@@ -85,7 +85,7 @@ UK View
 
 **Bios**
 
-For the people in the graph at the top of the page, I took their bios and made this word cloud [click to enlarge. Interactive [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/twitter-friends-bios).]:
+For the people in the graph at the top of the page, I took their bios and made this word cloud [click to enlarge.]:
 
 [![](/images/more-twitter-insights/Bio-Cloud.png)](/images/more-twitter-insights/Bio-Cloud.png)
 

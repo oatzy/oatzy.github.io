@@ -105,6 +105,6 @@ It's funny, it's romantic (but not sickeningly so) it's just generally good fun,
 
 Yeah. If you're around student age or are just a big nerd (or both), I'd recommend it. If you're not, maybe read up on it first..?
 
-[Only downside - not nearly enough [prancing](http://fuckyeahprancingcera.tumblr.com/) :p]
+[Only downside - not nearly enough [prancing](https://knowyourmeme.com/memes/prancing-cera) :p]
 
 Oatzy.

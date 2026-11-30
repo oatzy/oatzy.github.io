@@ -51,7 +51,7 @@ Now, this is another situation where the best numbers aren't readily available -
 
 This obviously raises the same problems I talked about in the [previous](https://oatzy.github.io/2010/10/01/more-twitter-insights.html) post. But for demonstrative purposes, I'll use the number I can get.
 
-So for this, I'm using [Twoolr](http://twoolr.com/), over the period Sept 1 - Oct 18 (48 days).
+So for this, I'm using Twoolr *[defunct]*, over the period Sept 1 - Oct 18 (48 days).
 
 [![](/images/twitter-bffs/friend-table1.jpg)](/images/twitter-bffs/friend-table1.jpg)
 
@@ -59,7 +59,7 @@ Now a problem arises here. Twoolr seems to be missing a significant number of pe
 
 So the last column isn't really much use. But it could suffice to take, say, the top 5 and call them my Twitter BFFs over that 48 day period, if only so we have something vaguely resembling an answer.
 
-Or alternatively I can just go [here](http://twitteranalyzer.com/ms.aspx?userId=oatz#), click on 'closest friends', and get this:
+Or alternatively I can just go to Twitter Analyzer *[defunct]*, click on 'closest friends', and get this:
 
 [![](/images/twitter-bffs/closest.jpg)](/images/twitter-bffs/closest.jpg)
 
@@ -97,7 +97,7 @@ I updated the network map (old version [here](https://oatzy.github.io/2010/07/31
 
 [![](/images/twitter-bffs/net-map-wo.png)](/images/twitter-bffs/net-map-wo.png)
 
-[click to embiggen. Interactive version with me [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/friend-network-1). Version without me [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/friend-network-2).]
+[click to embiggen.]
 
 2\) *Retweets*
 

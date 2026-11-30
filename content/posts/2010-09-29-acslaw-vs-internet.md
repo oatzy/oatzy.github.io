@@ -66,7 +66,7 @@ Head of the company, Andrew Crossley, made the [remark](http://www.theregister.c
 
 > "It was only down for a few hours. I have far more concern over the fact of my train turning up 10 minutes late or having to queue for a coffee than them wasting my time with this sort of rubbish."
 
-Now I don't know about you, but [antagonising](http://localhostr.com/files/34804c/1285181519074.png) [your attackers](/images/acslaw-vs-internet/opacs4.png) seems like a poor move. Anonymous attacked again, this time knocking out the server and causing it to reset.
+Now I don't know about you, but antagonising [your attackers](/images/acslaw-vs-internet/opacs4.png) seems like a poor move. Anonymous attacked again, this time knocking out the server and causing it to reset.
 
 But [here's](http://torrentfreak.com/acslaw-anti-piracy-law-firm-torn-apart-by-leaked-emails-100925/) what happened this time:
 
@@ -160,7 +160,7 @@ Since, in America, copyright holders don't need to prove actual economic harm to
 
 NB/ The RIAA even [tried to sue](http://arstechnica.com/old/content/2005/02/4587.ars) a deceased woman, who didn't even own a computer while alive(!).
 
-But if you are ever accused of infringement and believe it to be wrongful, tell them so. If you need more advice, visit [Being Threatened](http://beingthreatened.yolasite.com/).
+But if you are ever accused of infringement and believe it to be wrongful, tell them so. If you need more advice, visit [Being Threatened](http://beingthreatened.yolasite.com/) *[defunct]*.
 
 If, on the other hand, the accusations are true, use your best judgement. If you think the settlement is just, pay it. If not, you can either try ignoring it, or seek legal advise in so far as disputing the amount demanded.
 

@@ -20,7 +20,7 @@ blogger_orig_url: https://oatzy.blogspot.com/2010/10/follow-up-women-really-do-t
 
 As *Aerliss* quite rightly pointed out, taking an average over the last 2 weeks isn't that accurate for anyone who has been uncharacteristically quite or talkative over that period. Problem was, I couldn't get numbers for further back than that.
 
-In fact, it turns out the numbers I would've gotten with the Twitter API, I can get in browser by going to, for example [http\://twitter.com/statuses/friends/oatz.xml](http://twitter.com/statuses/friends/oatz.xml).
+In fact, it turns out the numbers I would've gotten with the Twitter API, I can get in browser by going to, for example `http://twitter.com/statuses/friends/oatz.xml`.
 
 And what you can get in there is the date a user joined and their total number of tweets, which means you can work out a '*lifetime average*'.
 
@@ -32,7 +32,7 @@ Anyway. I ran the numbers. Some were surprisingly close to those I got yesterday
 
 What I found was that there are 3 particular outliers - 3 women who are WILDLY more talkative that anyone else I follow.
 
-So for the sake of naming and shaming, and so you can all feel vaguely competitive with each other, [here](https://spreadsheets.google.com/ccc?key=0AgfLII2ZglYqdElDbEd0algtbnVMTm5yeWtnQVJQcUE&hl=en&authkey=CPvimbUN) are the numbers:
+So for the sake of naming and shaming, and so you can all feel vaguely competitive with each other, here are the numbers:
 
 [![](/images/follow-up-women-really-do-tweet-more/stats.png)](/images/follow-up-women-really-do-tweet-more/stats.png)
 

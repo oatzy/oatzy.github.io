@@ -27,13 +27,13 @@ The show starts at 7:45, around that dip before the main 'mountain'. And probabl
 
 **Would you..?**
 
-This was mostly just playing with a type of graph on [ManyEyes](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/would-you-hero-enrique-iglesias) - graphing (some of) the lyrics of [Hero](http://www.youtube.com/watch?v=koJlIGDImiU) by Enrique Igelsias
+This was mostly just playing with a type of graph on ManyEyes *[defunct]* - graphing (some of) the lyrics of [Hero](http://www.youtube.com/watch?v=koJlIGDImiU) by Enrique Igelsias
 
 [![](/images/some-random-infographics/enrique.png)](/images/some-random-infographics/enrique.png)
 
 **Student Loans (So Far)**
 
-This basically [graphs](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/2-years-worth-of-student-loan-uk) what I owe already, from two years of university study
+This basically graphs what I owe already, from two years of university study
 
 [![](/images/some-random-infographics/StudentLoanRepayment.jpg)](/images/some-random-infographics/StudentLoanRepayment.jpg)
 
@@ -43,7 +43,7 @@ Total? Nearly *£15,000*! Joy.
 
 **Write Her a Song**
 
-I got a list from some website, of songs about girls (where a first name is explicitly given). I counted occurrences of names and made this [word cloud](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/songs-with-girls-names-in-the-titl) of popular names
+I got a list from some website, of songs about girls (where a first name is explicitly given). I counted occurrences of names and made this word cloud of popular names
 
 [![](/images/some-random-infographics/Girl-names.jpg)](/images/some-random-infographics/Girl-names.jpg)
 

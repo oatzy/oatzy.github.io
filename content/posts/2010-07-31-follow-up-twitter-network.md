@@ -23,9 +23,9 @@ So with the 10 people I follow who follow over 100 people, there were some conne
 
 This is a stripped down version of the one featured in yesterday's post - people who never tweet [dead accounts] are omitted.
 
-In case you were wondering, shinelikestars6 has a red circle on account of him being my nemesis. And he insisted upon it. The interactive version is [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/friend-follows-version-3).
+In case you were wondering, shinelikestars6 has a red circle on account of him being my nemesis. And he insisted upon it.
 
-Here it is without me in the graph [interactive [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/friend-follows-version-4)]:
+Here it is without me in the graph:
 
 [![](/images/follow-up-twitter-network/sans-graph1.png)](/images/follow-up-twitter-network/sans-graph1.png)
 

@@ -71,7 +71,7 @@ So for a '*tweet epidemic*', a tweet/RT has to come into contact with one of the
 
 The major different between the "*Blair*" meme and the "*Copy*" meme, is that in the former, '*patient zero*' was a 'connector' - highly influential with lots of followers. So it's not that surprising that it spread.
 
-[And it was also funny, which made it more ['contagious'](http://www.channel4.com/news/articles/politics/tony+blairaposs+book+takes+unexpected+journey/3759707).]
+[And it was also funny, which made it more 'contagious'.]
 
 The problem with the "*Copy*" meme is that, by it's nature, it's harder to trace back to it's original source. [Know Your Meme](http://knowyourmeme.com/memes/sometimes-i-just-want-to-copy-someone-else%E2%80%99s-status) cites the first appearance<em>\*</em> as being on *August 26th* by @*Tim_Waters* - a Leeds man with 507 followers. Which isn't a significant number.
 

@@ -45,8 +45,6 @@ So I tried to recall through whom I met everyone (some before or outside of Twit
 
 [![](/images/six-degrees-and-how-we-met/twit-connect.png)](/images/six-degrees-and-how-we-met/twit-connect.png)
 
-*[Edit]* - Interactive ManyEyes version [here](http://manyeyes.alphaworks.ibm.com/manyeyes/visualizations/twitter-introductions)
-
 So for example: I met Alex in primary school. Through him I met Sally, and through Sally I met Amy. Through Amy I met Joe (*PkmnTrainerJ*), and through Joe I met *Aerliss*, *CatfoodJackson* and *ZeRootOfAllEvil*.
 
 It's also important to note that this ignores how other people in my network were introduced to each other, and ignores anyone that I may have introduced to someone else.

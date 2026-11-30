@@ -41,7 +41,7 @@ Day 1) **His Missing Face** - *Body Integrity Identity Disorder* (based on the d
 
 I'm being vague in the off chance I let you read any of them. I don't want to give any spoilers :]
 
-Much beyond that, I'm going to be scraping the [DSM-IV](http://allpsych.com/psychology101/disorders.html) and wikipedia for ideas - which is another bonus to having mental illness as a 'theme': plenty of potential jumping off points. Also, mental illness is just plain fascinating.
+Much beyond that, I'm going to be scraping the [DSM](https://en.wikipedia.org/wiki/DSM-5) and wikipedia for ideas - which is another bonus to having mental illness as a 'theme': plenty of potential jumping off points. Also, mental illness is just plain fascinating.
 
 I am finding, though, that the ideas seem better in concept than in execution. Not that that's too much a problem, since quantity matters more than quality in NaNo.
 
