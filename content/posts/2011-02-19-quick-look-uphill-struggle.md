@@ -17,7 +17,7 @@ blogger_id: tag:blogger.com,1999:blog-14769935.post-368088204837233953
 blogger_orig_url: https://oatzy.blogspot.com/2011/02/quick-look-uphill-struggle.html
 ---
 
-When the parent's work schedules both coincide with a school day, it's often my displeasure to have to retrieve the small one from school. And because I don't drive, that's a *~30min* round trip, which involves a fairly [steep hill](http://runkeeper.com/user/oatzy/activity/24429951).
+When the parent's work schedules both coincide with a school day, it's often my displeasure to have to retrieve the small one from school. And because I don't drive, that's a *~30min* round trip, which involves a fairly steep hill.
 
 I don't much care for it.
 

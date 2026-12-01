@@ -35,7 +35,7 @@ Aside from that, I've been 'hired' to make the website for Dearne Valley Swimmin
 
 [I also re-drew and vectorised their logo at no extra cost]
 
-Now, according to [this flowchart](http://www.shouldiworkforfree.com/), seeing as it's for my mum, I should work for free. Not that I've [ever charged](http://www.myspace.com/philosophicalsheep/blog/433294363) for building a website.
+Now, according to [this flowchart](http://www.shouldiworkforfree.com/), seeing as it's for my mum, I should work for free. Not that I've ever charged for building a website.
 
 [![](/images/designing-for-free/logo.png)](/images/designing-for-free/logo.png)
 

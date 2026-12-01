@@ -79,7 +79,7 @@ And for the love of God, please stop doing the thing where things suddenly fly o
 
 *Tron: Legacy* is still running at cinemas, and should be released on DVD around April. The game and GN are available now. The original *Tron* is suspiciously hard to come by. Which seems to me like a poor move, and the sort of move that encourages piracy. But no doubt it'll be released along with *Legacy* (probably as a boxset), if not before then.
 
-And as far as sequels, one is currently being written, and while it's still waiting to be greenlit, it seems [inevitable](http://io9.com/5732435/).
+And as far as sequels, one is currently being written, and while it's still waiting to be greenlit, it seems inevitable.
 
 There's certainly plenty to lead on from; what happened to Jeff Bridges and the Grid, how is Quorra going to cope with being a program in the real world, and how is [Ed Dillinger Jr.](http://io9.com/5707924/does-tron-legacys-secret-cameo-reveal-tron-3s-next-villain), son of the original film's (real world) villain, going to react to Sam taking over control of Encom..
 

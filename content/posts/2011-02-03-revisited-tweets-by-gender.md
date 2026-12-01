@@ -40,7 +40,7 @@ The other thing I did, for the shear hell of it, was the rates for the last 4 mo
 
 [![](/images/revisited-tweets-by-gender/rates-inter.png)](/images/revisited-tweets-by-gender/rates-inter.png)
 
-You can get the dataset for all these numbers - as well as totals, days online, changes in rates, etc. - [here](https://spreadsheets.google.com/ccc?key=0AgfLII2ZglYqdGFueEFZOUZJZUZ4b0ZZcXhVd3BnLVE&hl=en&authkey=CNq6gIUP).
+You can get the dataset for all these numbers - as well as totals, days online, changes in rates, etc. - [here](/files/revisited-tweets-by-gender/Sheet1.html).
 
 **What About Everyone Else?**
 

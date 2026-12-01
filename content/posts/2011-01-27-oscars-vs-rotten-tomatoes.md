@@ -35,7 +35,7 @@ Having been reconciled, extra data can then be pulled from FreeBase; and with a 
 
 NB/ some scores had to be input by hand, some scores are unavailable, and there may (but not necessarily) be errors.
 
-You can look at the data [here](https://spreadsheets.google.com/ccc?key=0AgfLII2ZglYqdEJyRFVOUk8ycXROZDFmRVUweEs2bmc&hl=en&authkey=CLj785cD).
+You can look at the data [here](/files/oscars-vs-rotten-tomatoes/Sheet1.html).
 
 **Analysis**
 

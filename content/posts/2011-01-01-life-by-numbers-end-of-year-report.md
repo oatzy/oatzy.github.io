@@ -127,13 +127,13 @@ Percent of days checked-in on: *58.7%*\
 Average number of 'days out' per week: *4*\
 Average check-ins per 'day out' - *3.68*
 
-Most frequently visited venue: [*Costa Coffee (Parkgate)*](http://foursquare.com/venue/2258481)\
+Most frequently visited venue: *Costa Coffee (Parkgate)*\
 Check-ins per week: *1.6*
 
 Most frequently visited franchise: *Costa Coffee*\
 Days out that include visiting a Costa: *~67%*
 
-Check-in locations (via [4mapper](http://4mapper.appspot.com/?uid=446094)):
+Check-in locations (via 4mapper *[defunct]*):
 
 [![](/images/life-by-numbers-end-of-year-report/4mapper.jpg)](/images/life-by-numbers-end-of-year-report/4mapper.jpg)
 

@@ -22,7 +22,7 @@ blogger_orig_url: https://oatzy.blogspot.com/2011/08/toilet-seat-conundrum.html
 
 Gentlemen, do you leave to toilet seat up, or courteously put it down after use?
 
-I read a (somewhat tongue-in-cheek) article a while back, I can't remember where, that explained the toilet seat conundrum in terms of game theory.  As best I can remember, it was quite clever. I was recently reminded of it when reading a [Cracked article](http://www.cracked.com/blog/7-female-behaviors-that-baffle-men-explained21_p2/?utm_source=feedburner&utm_medium=feed&utm_campaign=Feed%3A+CrackedRSS+%28Cracked%3A+All+Posts%29&utm_content=Google+Reader), and thought I'd try to recreate it, and - as is my wont - take it a step further.
+I read a (somewhat tongue-in-cheek) article a while back, I can't remember where, that explained the toilet seat conundrum in terms of game theory.  As best I can remember, it was quite clever. I was recently reminded of it when reading a Cracked article - *"7 Female Behaviours That Baffle Men, Explained"* - and thought I'd try to recreate it, and - as is my wont - take it a step further.
 
 [Game theory](http://en.wikipedia.org/wiki/Game_theory), for those unfamiliar, is an area of maths/economics that studies 'competitive' interactions, "*in which an individual's success in making choices depends on the choices of others*".
 

@@ -54,7 +54,7 @@ The problem with using hailstone numbers is that it has the potential for massiv
 
 So my second idea was to combine it with the [Fibonacci Sequence](http://en.wikipedia.org/wiki/Fibonacci_sequence) - that is *1, 1, 2, 3, 5, 8, 13*, etc - where each number in the sequence is the sum of the two preceding numbers.
 
-This was actually inspired, slightly, by the *Tool* song *[Lateralis](http://youtu.be/EDlC7oG_2W4)*, where the syllables of the lyrics form a rising and falling Fibonacci Sequence:
+This was actually inspired, slightly, by the *Tool* song [*Lateralis*](https://youtu.be/Y7JG63IuaWs), where the syllables of the lyrics form a rising and falling Fibonacci Sequence:
 
 > *Black / then / white are / all I see / in my infancy / red and yellow then came to be / reaching out to me / lets me see.*
 
@@ -78,9 +78,9 @@ Yes, it's a bit short and basic. But all things considered, I'd say I did pretty
 
 **More Math Music**
 
-I've already [mentioned above](http://youtu.be/XJtLSLCJKHE) the music based on the digits of pi.
+I've already mentioned above the music based on the digits of pi.
 
-There was also a guy who worked out a way to convert games of [chess into music](http://jonathanwstokes.com/2011/02/14/chess-music/).
+There was also a guy who worked out a way to convert games of chess into music.
 
 And, as mention briefly in a [previous post](https://oatzy.github.io/2011/04/21/markovs-next-tweet.html), you can go (almost) completely random and generate music using Markov chains - [for example](http://thepasqualian.com/?p=1831).
 

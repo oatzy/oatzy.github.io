@@ -128,7 +128,7 @@ So this is still just an approximate model of follower growth. In the real world
 
 If you wanted to simulate this behaviour, you can add randomness into the (code) model. But as with the real world, it's ultimately just noise and not really necessary.
 
-So the behaviour of the model may not be as rich as in the real world, but it's '[close enough](http://knowyourmeme.com/system/icons/2611/original/close_enough.png?1273013490)'.
+So the behaviour of the model may not be as rich as in the real world, but it's '[close enough](https://knowyourmeme.com/memes/close-enough)'.
 
 Other things that aren't accounted for are the fact that variables may change over time. Instead, we assume that their variation is insignificant and can be averaged out. The only time the change would really become significant and worth accounting for is if you suddenly became 'famous' (internet famous counts). But for most people this is not a concern, and more importantly it's not predictable.
 
@@ -146,4 +146,4 @@ Oatzy.
 
 [Pro tip: people like to be able to put a number on how much better they are than their friends.]
 
-Flowcharts created with free, online app [Lucid Chart](http://www.lucidchart.com/)
+Flowcharts created with free, online app [Lucid Chart](https://lucid.co/lucidchart)

@@ -72,9 +72,9 @@ So here's the graph of that spread
 
 And reassuringly, it bears some similarity to epidemiology graphs - it hits at tipping point at the third generation causing a massive burst of reblogs, then slowly dies out; albeit with a secondary hump after generation 5.
 
-You can actually see why the tipping points happen by the clusters in the network graph - the biggest super-node, *[matt-smith-](http://matt-smith-.tumblr.com/)*, exposed the image to a massive audience of *Doctor Who* fans.
+You can actually see why the tipping points happen by the clusters in the network graph - the biggest super-node, *matt-smith-*, exposed the image to a massive audience of *Doctor Who* fans.
 
-Similarly in generation 5 with *[fuckyeahdrwho](http://fuckyeahdrwho.tumblr.com/)* - the second largest circular cluster - though the effect was smaller, arguably because a large number of people had already seen it at that point.
+Similarly in generation 5 with *fuckyeahdrwho* - the second largest circular cluster - though the effect was smaller, arguably because a large number of people had already seen it at that point.
 
 **Bar Graph of My Favorite Pies**
 
