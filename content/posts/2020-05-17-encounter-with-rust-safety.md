@@ -10,7 +10,7 @@ modified_time: '2019-05-17T00:00:00.000-00:00'
 
 A little while back, I decided to rewrite an old python tools of mine in rust.
 
-This tool uses [torrent api](https://torrentapi.org/apidocs_v2.txt?&app_id=blog_example), an public api for searching torrents.
+This tool uses 'torrent api' *[defunct]*, an public api for searching torrents.
 
 Now, the torrent api has an aggressive rate limit - it won't allow more than 1 request every 2 seconds. This means we have to actively limit our requests.
 

@@ -187,7 +187,7 @@ Note - I use [Pocket Casts](https://www.pocketcasts.com/), which provides only '
 <br/>
 
 *Some favourites*:
-- [The Daily Zeitgeist](https://www.iheart.com/podcast/105-the-daily-zeitgeist-28516718/)
+- [The Daily Zeitgeist](https://www.podchaser.com/podcasts/the-daily-zeitgeist-581349)
 - [Hit Parade](https://slate.com/podcasts/hit-parade)
 - [The Infinity Podcast](https://theinfinitypod.libsyn.com/)
 - [Talking Simpsons](https://talkingsimpsons.libsyn.com/)

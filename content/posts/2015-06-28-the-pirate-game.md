@@ -180,7 +180,7 @@ Then the hard part is going to be setting up multi-player with Google Play Servi
 
 When it is done, I'll post links and such here for anyone that might be interested.
 
-*<strong>[edit]</strong>* - If you want to try the current beta, you can get it [here](https://play.google.com/store/apps/details?id=com.cavillum.pirategame.android).
+*<strong>[edit]</strong>* - It's no longer available on the playstore, but you can see the code [here](https://github.com/oatzy/pirategame).
 
 Also, given that making an Android game has turned out to be much easier than I expected, I may in fact make the previously discussed relativity game myself (once the Pirate Game is finished). In that case, I might also provide my code.
 

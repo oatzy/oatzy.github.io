@@ -260,7 +260,7 @@ where the equivalence is true in the Special relativistic limit. Notice that whe
 
 Here, we once again have the problem of combining the effects of multiple gravitating masses. Some would argue, at this point, that trying to be scientifically accurate is more trouble than it's worth. Still, I'm going to at least try.
 
-To start, we [can](http://www.ipgp.fr/~tarantola/Files/Professional/GPS/Neil_Ashby_Relativity_GPS.pdf) [replace](https://en.wikipedia.org/wiki/Time_dilation#Time_dilation_due_to_gravitation_and_motion_together) the Schwarzchild radius terms with the local (Newtonian) gravitational potentials as
+To start, we can [replace](https://en.wikipedia.org/wiki/Time_dilation#Time_dilation_due_to_gravitation_and_motion_together) the Schwarzchild radius terms with the local (Newtonian) gravitational potentials as
 
 \[ \frac{r_s}{r} = \frac{2GM}{c^2 r} \rightarrow&nbsp; \sum_i \frac{2 G M_i}{c^2 r_i} =&nbsp; \sum_i \frac{2U_i}{c^2} = \frac{2U}{c^2}\]
 

@@ -31,7 +31,7 @@ And it helps that I worked out how to easily extract data from Twitter (see [pre
 
 **Who Do I Follow?**
 
-This is one of the ones I did [before](https://oatzy.github.io/2010/10/01/more-twitter-insights.html) - collect together the bios of the people I follow, then make a word cloud (using [Wordle](http://www.wordle.net/))
+This is one of the ones I did [before](https://oatzy.github.io/2010/10/01/more-twitter-insights.html) - collect together the bios of the people I follow, then make a word cloud (using 'Wordle' *[defunct; not the puzzle one]*)
 
 [![](/images/some-twitter-infographics/edscription-cloud.png)](/images/some-twitter-infographics/edscription-cloud.png)
 
@@ -95,7 +95,7 @@ Data [here](https://github.com/oatzy/question-nobody-asked/blob/main/some-twitte
 
 **Where in the World Are My Followers?**
 
-The site I used [last time](https://oatzy.github.io/2010/10/01/more-twitter-insights.html) doesn't seem to exist anymore. So I'm using [MapMyFollowers](http://www.mapmyfollowers.com) instead. As the name suggests, these are my followers, rather than just the people I follow. Nonetheless..
+The site I used [last time](https://oatzy.github.io/2010/10/01/more-twitter-insights.html) doesn't seem to exist anymore. So I'm using MapMyFollowers *[defunct]*) instead. As the name suggests, these are my followers, rather than just the people I follow. Nonetheless..
 
 [![](/images/some-twitter-infographics/followers-map.jpg)](/images/some-twitter-infographics/followers-map.jpg)
 
@@ -111,7 +111,7 @@ Here's a zoom in on the UK
 
 [![](/images/some-twitter-infographics/tweet-cloud.png)](/images/some-twitter-infographics/tweet-cloud.png)
 
-Made with [Wordle](http://www.wordle.net/), with data from [TweetStats](http://tweetstats.com/).
+Made with 'Wordle', with data from [TweetStats](http://tweetstats.com/).
 
 Words are sized by how often I tweet them; and by extension, @usernames are sized by how often I tweet those people.
 
@@ -123,7 +123,7 @@ Couldn't get a good source on who @replies me. That was one of the things Twoolr
 
 **When Do I Tweet?**
 
-[Twoolr](http://twoolr.com/) used to be awesome for Twitter statistics. But sadly, when they left beta, they started charging. And their free service went to shit. Luckily, I found [TweetStats](http://tweetstats.com/). Weirdly, it doesn't need you to log-in or anything, but somehow it can pull data on (nearly) all your tweets - beyond the 3,200 limit. Strange.
+Twoolr *[defunct]* used to be awesome for Twitter statistics. But sadly, when they left beta, they started charging. And their free service went to shit. Luckily, I found [TweetStats](http://tweetstats.com/). Weirdly, it doesn't need you to log-in or anything, but somehow it can pull data on (nearly) all your tweets - beyond the 3,200 limit. Strange.
 
 Here's some more graphs
 

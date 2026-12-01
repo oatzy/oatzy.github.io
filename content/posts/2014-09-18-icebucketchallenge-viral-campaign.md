@@ -59,7 +59,7 @@ This makes the system self-limiting, meaning that the number of infected people 
 
 [![](/images/icebucketchallenge-viral-campaign/yt-trend.png)](/images/icebucketchallenge-viral-campaign/yt-trend.png)
 
-We don't have hard data on how many people did the challenge over time, but we can get an idea of what happened by looking at the YouTube search numbers for the phrase 'ice bucket challenge' (above, via [Google Trends](http://www.google.com/trends/explore#q=ice%20bucket%20challenge&date=today%203-m&gprop=youtube&cmpt=q)).
+We don't have hard data on how many people did the challenge over time, but we can get an idea of what happened by looking at the YouTube search numbers for the phrase 'ice bucket challenge' (above, via [Google Trends](https://trends.google.com/explore?q=ice%2520bucket%2520challenge&date=2014-08-01%202014-10-01)).
 
 I mean, it seems reasonable to assume some loose correlation between the number of people doing the challenge, the number of videos of people doing the challenge, and the number of searches for those videos. Searches peaked on August 21st, in case you were wondering.
 

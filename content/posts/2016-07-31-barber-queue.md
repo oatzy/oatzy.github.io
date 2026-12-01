@@ -307,7 +307,9 @@ My boss recently pointed out that it'd been over a year since my last blog post.
 
 The last blog post was about the making of an Android game - The Pirate Game.
 
-The game is now finished-ish and has been released in 'beta' on the [Play Store](https://play.google.com/store/apps/details?id=com.cavillum.pirategame.android).
+~~The game is now finished-ish and has been released in 'beta' on the Play Store.~~ *[defunct]*
+
+The code is available [here](https://github.com/oatzy/pirategame)
 
 In the [previous post](https://oatzy.github.io/2015/06/29/the-pirate-game.html), I mentioned that the game would eventually get a less utilitarian design. I ended up making that design myself (because I'm a control freak). I'm pretty pleased with how it turned out.
 
@@ -323,9 +325,9 @@ So yeah. I finally got a job. I'm now a Software Developer at a company called [
 
 The company sells large scale 'storage solutions' to companies primarily in the VFX industry, as well as universities and other such people that do high performance computing.
 
-What I personally work on is primarily a Python API for the [IBM Spectrum Scale](http://www-03.ibm.com/systems/uk/storage/spectrum/scale/) (GPFS) filesystem. You can see the [API docs online](https://web.archive.org/web/20180202035444/http://www.arcapix.com:80/gpfsapi/). I wrote a decent amount of the documentation (and the code that's being documented).
+What I personally work on is primarily a Python API for the [IBM Spectrum Scale](http://www-03.ibm.com/systems/uk/storage/spectrum/scale/) (GPFS) filesystem. You can see the [API docs online](https://www.arcapix.com/pixstorapi/). I wrote a decent amount of the documentation (and the code that's being documented).
 
-In particular, the '[Getting Started With List Processing](https://web.archive.org/web/20180203222002/http://www.arcapix.com:80/gpfsapi/list_processing_guide.html)' guide. Admittedly the topic is a bit niche - I doubt many readers of this blog even know of GPFS, let along have a cluster with it installed. But you might still find it interesting; you can learn some stuff about [MapReduce](https://en.wikipedia.org/wiki/MapReduce) - a technique for taking advantage of parallelism when processing large data-sets.
+In particular, the '[Getting Started With List Processing](https://www.arcapix.com/pixstorapi/list_processing_guide.html)' guide. Admittedly the topic is a bit niche - I doubt many readers of this blog even know of GPFS, let along have a cluster with it installed. But you might still find it interesting; you can learn some stuff about [MapReduce](https://en.wikipedia.org/wiki/MapReduce) - a technique for taking advantage of parallelism when processing large data-sets.
 
 There's also the '[example scripts](https://github.com/arcapix/gpfsapi-examples)' repository - scripts written to use the API, some of while I wrote. But, again, they're a bit niche.
 

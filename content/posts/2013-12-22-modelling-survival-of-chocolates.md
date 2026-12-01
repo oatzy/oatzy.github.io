@@ -121,7 +121,7 @@ One thing to look at would be how changing the probabilities affects the rate of
 It might also be worth adding an option where a person can pick again if their prefered chocolate isn't avaiable.\
 **And the IgNobel Prize for Medicine goes to..\.**
 
-So that's that. And I can definitely see the original paper being nominated for an [IgNobel](http://www.improbable.com/ig/), at the very least.
+So that's that. And I can definitely see the original paper being nominated for an [IgNobel](https://improbable.com/ig/about-the-ig-nobel-prizes/), at the very least.
 
 As for me, I have some [gift wrapping](https://oatzy.github.io/2011/12/29/gift-wrapping.html) I really need to get to..\.
 
