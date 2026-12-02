@@ -1,6 +1,7 @@
 """Phase 4D: turn a lychee JSON report into _migration/dead-links.tsv (report only, nothing applied).
 
-usage: python3 -I _migration/scripts/dead_links.py LYCHEE_JSON   (run from the repo root)
+usage: python3 -I _migration/scripts/dead_links.py LYCHEE_JSON [OUT_TSV]   (run from the repo root)
+       OUT_TSV defaults to _migration/dead-links.tsv; use another path for the MySpace scan so that report survives.
 
 lychee was run on the built post pages (see phase4-notes.md). Here: drop root-relative noise, re-check
 soft failures once with a browser UA, classify, and look up the Wayback snapshot nearest each post's date
@@ -13,6 +14,14 @@ SOCIAL = ("twitter.com", "x.com", "t.co", "facebook.com", "fb.me", "linkedin.com
           "plus.google.com", "myspace.com", "foursquare.com", "letterboxd.com", "trakt.tv", "runkeeper.com")
 UA = {"User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"}
 POSTS = {os.path.basename(p)[11:-3]: os.path.basename(p)[:-3] for p in glob.glob("content/posts/*.md")}
+
+
+def page_of(f):
+    """Built file -> report label whose first 10 chars are a YYYY-MM-DD date (for the Wayback lookup)."""
+    parts = f.split("/")
+    if len(parts) >= 4 and parts[-4] == "philosophicalsheep" and parts[-1] == "index.html":
+        return f"{parts[-3]}-{parts[-2]}-15-myspace"  # month page: mid-month
+    return POSTS.get(os.path.basename(f)[:-5])
 
 
 def social(url):
@@ -42,12 +51,12 @@ def wayback(url, date):
     return "lookup failed"
 
 
-def main(path):
+def main(path, out="_migration/dead-links.tsv"):
     d = json.load(open(path))
     found = {}  # (post, url) -> status
     for m in ("error_map", "timeout_map", "success_map"):
         for f, es in d.get(m, {}).items():
-            post = POSTS.get(os.path.basename(f)[:-5])
+            post = page_of(f)
             for e in es:
                 u = e["url"]
                 if not u.startswith("http") or not post:
@@ -84,7 +93,7 @@ def main(path):
                 cache[key] = wayback(r[1], r[0][:10].replace("-", ""))
                 time.sleep(1)
             rows[i] = r[:3] + (cache[key],)
-    with open("_migration/dead-links.tsv", "w") as f:
+    with open(out, "w") as f:
         f.write("post\turl\tstatus\twayback_url\n")
         for r in rows:
             f.write("\t".join(r) + "\n")
@@ -95,4 +104,5 @@ def main(path):
 
 if __name__ == "__main__":
     assert social("https://mobile.twitter.com/x") and not social("https://notx.com/")
-    main(sys.argv[1])
+    assert page_of("public/philosophicalsheep/2007/04/index.html") == "2007-04-15-myspace"
+    main(*sys.argv[1:3])
