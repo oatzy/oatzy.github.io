@@ -170,3 +170,25 @@ pre { background: var(--code-bg); padding: .75rem 1rem; overflow-x: auto; border
 /* GenericOutput */ .chroma .go { color:#1f2328 }
 /* GenericUnderline */ .chroma .gl { text-decoration:underline }
 /* TextWhitespace */ .chroma .w { color:#fff }
+
+/* Old MySpace blog (/philosophicalsheep/) */
+.easter-egg { margin-top: 3rem; text-align: right; font: .8rem var(--sans); }
+.easter-egg a { color: var(--muted); }
+.myspace { --ms-blue: #1d4ed8; }
+.myspace a { color: var(--ms-blue); }
+.ms-header { display: block; max-width: 100%; height: auto; margin: 0 0 1rem; }
+.myspace h1 { margin-bottom: 1.5rem; }
+.myspace .post-list small { color: var(--muted); font-family: var(--sans); }
+.ms-post { border-top: 1px solid var(--rule); padding-top: 1rem; margin-bottom: 2rem; }
+.ms-post h2 { font-size: 1.25rem; margin: 0 0 .15rem; }
+.ms-post h2 a { color: inherit; text-decoration: none; }
+.ms-post h2 a:hover { color: var(--ms-blue); }
+.ms-post img { display: block; max-width: 100%; height: auto; margin: 1rem auto; }
+.mood { font-style: italic; }
+.ms-comments { margin: 1.25rem 0 0 1rem; padding-left: 1rem; border-left: 3px solid var(--rule); font-size: .92rem; }
+.ms-comments h3 { font-size: .9rem; color: var(--muted); margin: 0 0 .5rem; }
+.ms-comment { margin-bottom: .75rem; }
+.ms-comment b { font-family: var(--sans); font-size: .85rem; }
+.ms-comment p { margin: .15rem 0 0; }
+.ms-author b { color: var(--ms-blue); }
+.ms-nav { display: flex; justify-content: space-between; gap: 1rem; border-top: 1px solid var(--rule); padding-top: 1rem; font: .9rem var(--sans); }

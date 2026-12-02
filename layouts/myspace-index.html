@@ -1,0 +1,13 @@
+{{ define "main" }}
+<div class="myspace">
+<h1><img class="ms-header" src="/images/myspace/header.png" alt="{{ .Title }}" width="500" height="120"></h1>
+{{ .Content }}
+{{ range (where site.RegularPages "Section" "myspace").GroupByDate "2006" }}
+<h2>{{ .Key }}</h2>
+<ul class="post-list">
+  {{ range .Pages.Reverse }}<li><a href="{{ .RelPermalink }}">{{ .Date.Format "January" }}</a> <small>{{ $n := len (findRE `<article ` .Content) }}{{ $n }} post{{ if ne $n 1 }}s{{ end }}</small></li>
+  {{ end }}
+</ul>
+{{ end }}
+</div>
+{{ end }}

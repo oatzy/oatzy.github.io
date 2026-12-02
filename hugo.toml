@@ -21,6 +21,7 @@ disableKinds = ["section", "rss", "sitemap"]
 [permalinks]
   # Jekyll's /:year/:month/:day/:title.html (ugly URL adds .html); dates are stored in UTC to match.
   posts = "/:year/:month/:day/:slug"
+  myspace = "/philosophicalsheep/:year/:month/"
 
 [uglyURLs]
   posts = true

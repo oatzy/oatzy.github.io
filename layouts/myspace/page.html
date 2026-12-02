@@ -1,0 +1,13 @@
+{{ define "main" }}
+{{ $months := (where site.RegularPages "Section" "myspace").ByDate }}
+<div class="myspace">
+<a href="/philosophicalsheep/"><img class="ms-header" src="/images/myspace/header.png" alt="Oatzy's Blog on MySpace" width="500" height="120"></a>
+<h1>{{ .Title }}</h1>
+{{ .Content }}
+<nav class="ms-nav" aria-label="Months">
+  {{ with $months.Next . }}<a href="{{ .RelPermalink }}" rel="prev">&larr; {{ .Title }}</a>{{ end }}
+  <a href="/philosophicalsheep/">All months</a>
+  {{ with $months.Prev . }}<a href="{{ .RelPermalink }}" rel="next">{{ .Title }} &rarr;</a>{{ end }}
+</nav>
+</div>
+{{ end }}
