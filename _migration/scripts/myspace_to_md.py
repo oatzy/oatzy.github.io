@@ -1,7 +1,8 @@
 """Convert the old MySpace blog dump into one Hugo content page per month (format only, wording untouched).
 
 usage: pandoc ~/Old-Blog.odt -t html -o old.html
-       python3 -I _migration/scripts/myspace_to_md.py old.html   (run from the repo root)
+       python3 -I _migration/scripts/myspace_to_md.py old.html [OUT_DIR]   (run from the repo root)
+       OUT_DIR defaults to content/myspace.
 
 Writes content/myspace/YYYY-MM.md (raw HTML; Hugo refuses .html content files by default). Commenters are cut to first name, profile links dropped,
 "N years ago" stamps dropped (relative to an unknown dump date), msplinks.com redirects decoded.
@@ -17,18 +18,28 @@ DATE = re.compile(r"^\d{1,2} [A-Z][a-z]{2} \d{4}$")
 TIME = re.compile(r"^\d{1,2}:\d\d [AP]M$")
 AGO = re.compile(r"^(about )?\d+ (year|month|week|day|hour|minute)s? ago$")
 AUTHOR = "christopher oates"
+# MySpace's Like/Comment buttons, and debris from the Greased Lightbox browser add-on that was running when the page was saved
+JUNK = re.compile(r"^(Like|·|Comment( \(\d+\))?|Loading image|Click anywhere to cancel|Image unavailable|Greased Lightbox.*|\?\?\+-|\.+|\.\..*%[0-9A-F]{2}.*)$")
 NICKNAMES = {"...I defy gravity..."}  # not a real name, so kept whole
 
 
 class Blocks(HTMLParser):
-    """Flatten pandoc's nested lists into a stream of (kind, inner_html, text) p/h4 blocks."""
+    """Flatten pandoc's nested lists into a stream of (kind, inner_html, text) blocks: p, h4, and the inline
+    text of li items (some posts' bodies sit directly in list items, not in paragraphs)."""
 
     def __init__(self):
         super().__init__(convert_charrefs=True)
         self.out, self.cap = [], None
 
+    def flush(self):
+        kind, parts, text = self.cap
+        self.out.append((kind, "".join(parts).strip(), " ".join("".join(text).split())))
+        self.cap = None
+
     def handle_starttag(self, tag, attrs):
-        if tag in ("p", "h4") and self.cap is None:
+        if self.cap is not None and self.cap[0] == "li" and tag in ("p", "h4", "ul", "ol", "li", "div"):
+            self.flush()  # li text so far is its own block; the nested block is handled below
+        if tag in ("p", "h4", "li") and self.cap is None:
             self.cap = [tag, [], []]
         elif self.cap is not None:
             a = dict(attrs)
@@ -43,9 +54,7 @@ class Blocks(HTMLParser):
 
     def handle_endtag(self, tag):
         if self.cap is not None and tag == self.cap[0]:
-            kind, parts, text = self.cap
-            self.out.append((kind, "".join(parts).strip(), " ".join("".join(text).split())))
-            self.cap = None
+            self.flush()
         elif self.cap is not None and tag in ("a", "em", "strong", "del"):
             self.cap[1].append(f"</{tag}>")
 
@@ -90,7 +99,7 @@ def parse(blocks):
             continue
         elif kind == "h4" and state == "head":
             p["title"] = text
-        elif kind != "p":
+        elif kind not in ("p", "li") or JUNK.match(text) or (kind == "li" and not inner):
             continue
         elif state in ("head", "body") and text.startswith("Current mood:") and not p["body"]:
             p["mood"] = text[len("Current mood:"):].strip()
@@ -151,7 +160,7 @@ def main():
     months = defaultdict(list)
     for p in posts:
         months[p["date"].strftime("%Y-%m")].append(p)
-    out_dir = Path("content/myspace")
+    out_dir = Path(sys.argv[2] if len(sys.argv) > 2 else "content/myspace")
     out_dir.mkdir(parents=True, exist_ok=True)
     for key, ps in months.items():
         # dump is newest first; show each month oldest first, same-day posts by time
@@ -171,4 +180,5 @@ def main():
 
 
 if __name__ == "__main__":
+    assert JUNK.match("..0%CAI%AB") and JUNK.match("....") and JUNK.match("Comment (3)") and not JUNK.match("..and then")
     main()
