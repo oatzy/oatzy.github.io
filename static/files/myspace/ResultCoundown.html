@@ -1,0 +1,66 @@
+<html>
+<head>
+<script language="javascript" type="text/javascript"><!--
+//<![CDATA[
+var startPosition=0;
+
+function Resultcountdown()
+{
+var ResultDay = "August 16,"
+var today = new Date()
+var thisYear = today.getFullYear()
+var ResultDate = new Date(ResultDay + thisYear)
+var diff = ResultDate.getTime() - today.getTime();
+var days = Math.floor(diff / (1000 * 60 * 60 * 24));
+
+if ((days < 0) && (days >= -1)) {
+var mainMessage =" Results Day!! w00t! Must Get To School... Now!";
+var speed=175;
+var scrollingRegion=100;
+var tempLoc=(scrollingRegion*3/mainMessage.length)+1;
+if (tempLoc<1) {tempLoc=1}
+var aut="emsanta"
+var counter;
+for(counter=0;counter<=tempLoc;counter++);
+mainMessage+=mainMessage;
+document.clock.Resultcountdown.value =mainMessage.substring(startPosition,startPosition+scrollingRegion);
+startPosition++;
+if(startPosition>scrollingRegion) startPosition=0;
+setTimeout("Resultcountdown()",speed); 
+}
+
+else {
+if (days >= 0) {
+var theDay = ResultDate;
+} else {
+var theDay = new Date(ResultDate.getYear()+1,ResultDate.getMonth(),ResultDate.getDate());
+}
+var second = Math.floor((theDay.getTime() - today.getTime())/1000);
+var minute = Math.floor(second/60);
+var hour = Math.floor(minute/60);
+var day = Math.floor(hour/24);
+CDay= day;
+CHour= hour % 24;
+CMinute= minute % 60;
+CSecond= second % 60;
+var DayTill =  CDay + " days, " + CHour + " hours, " + CMinute + " minutes and " + CSecond + " seconds";
+document.clock.Resultcountdown.value = DayTill;
+var counter = setTimeout("Resultcountdown()", 1000);
+}
+}
+//]]>
+//-->
+</script>
+<link href="style.css" rel="stylesheet" type="text/css">
+</head>
+
+<body onLoad="Resultcountdown();">
+	<br />
+	<h1>Count Down To A-Level Results Day</h1>
+	<br />
+
+   <form name="clock">
+    <p><input name="Resultcountdown" size="45"></p>
+   </form>
+</body>
+</html>
