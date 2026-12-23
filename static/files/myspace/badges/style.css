@@ -1,0 +1,39 @@
+.badgebox {
+	background-color: #DFFFFF;
+	border: thin dashed #CCCCCC;
+	text-align: center;
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	height: auto;
+	width: 600px;
+	float: none;
+	left: auto;
+	right: auto;
+}
+h1 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 18px;
+	font-style: normal;
+	color: #000000;
+	text-align: center;
+}
+h2 {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 16px;
+}
+li {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 10px;
+	color: #000000;
+	list-style-type: decimal;
+}
+
+p {
+	font-family: Verdana, Arial, Helvetica, sans-serif;
+	font-size: 12px;
+	font-style: normal;
+	color: #000000;
+	background-position: center center;
+	text-align: center;
+}
