@@ -100,7 +100,6 @@ post	url	status	wayback_url
 2007-09-15-myspace	http://www.youtube.com/watch?v=xuZl9tRqjoQ	dead (404)	https://web.archive.org/web/20080115084431/http://www.youtube.com:80/watch?v=xuZl9tRqjoQ
 2007-10-15-myspace	http://groups.myspace.com/noddyslegs	unverifiable (404)	
 2007-10-15-myspace	http://icanhascheezburger.com/	dead (Error (cached) / recheck error: URLError)	
-2007-10-15-myspace	http://myscaps.blogspot.com/	dead (404)	
 2007-10-15-myspace	http://profile.myspace.com/index.cfm?fuseaction=..&_i=63c0f36b-97e6-4962-9c19-96e81ca65880&_u=http%3A%2F%2Fvids.myspace.com%2Findex.cfm%3Ffuseaction%3Dvids.individual%26videoid%3D19291569	unverifiable (Error (cached))	
 2007-10-15-myspace	http://technorati.com/blogs/blog.myspace.com%2Fphilosophicalsheep	dead (404)	
 2007-10-15-myspace	http://technorati.com/blogs/oatzyatuni.blogspot.com	dead (404)	
@@ -116,6 +115,9 @@ post	url	status	wayback_url
 2007-10-15-myspace	http://www.youtube.com/watch?v=HrlSkcHQnwI	dead (404)	https://web.archive.org/web/20071024175434/http://www.youtube.com/watch?v=HrlSkcHQnwI
 2007-10-15-myspace	http://www.youtube.com/watch?v=RMsBSHi_txU	dead (404)	
 2007-10-15-myspace	http://www.youtube.com/watch?v=Rn2HIBcirqM	dead (404)	https://web.archive.org/web/20071011104418/http://www.youtube.com:80/watch?v=Rn2HIBcirqM
+2007-10-15-myspace	http://www.warwicksu.com/organisation/9584/	dead (soft 404: 200 with 'Sorry, there was a problem')	https://web.archive.org/web/20071011072504/http://warwicksu.com:80/organisation/9584/
+2007-10-15-myspace	http://www.warwicksu.com/organisation/8828/	dead (soft 404: 200 with 'Sorry, there was a problem')	https://web.archive.org/web/20071011062105/http://warwicksu.com:80/organisation/8828/
+2007-10-15-myspace	http://www.warwicksu.com/organisation/10753/	dead (soft 404: 200 with 'Sorry, there was a problem')	https://web.archive.org/web/20071011063425/http://warwicksu.com:80/organisation/10753/
 2007-11-15-myspace	http://christmas.howstuffworks.com/rudolph-red-nose-reindeer.htm	dead (Network error: Connection failed. Check network connectivity / recheck error: URLError)	https://web.archive.org/web/20071128020149/http://christmas.howstuffworks.com:80/rudolph-red-nose-reindeer.htm
 2007-11-15-myspace	http://christmas.howstuffworks.com/santa-elf.htm	dead (Network error: Connection failed. Check network connectivity / recheck error: URLError)	
 2007-11-15-myspace	http://en.wikipedia.org/wiki/ChocolatePleasure_of_consuming	dead (404)	
