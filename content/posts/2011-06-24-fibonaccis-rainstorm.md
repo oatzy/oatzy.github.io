@@ -16,7 +16,7 @@ blogger_id: tag:blogger.com,1999:blog-14769935.post-6175780257131559206
 blogger_orig_url: https://oatzy.blogspot.com/2011/06/fibonaccis-rainstorm.html
 ---
 
-A couple years back I got it in my head that I was going to try and write a musical about time travel.
+A couple years back I got it in my head that I was going to try and write [a musical about time travel](/philosophicalsheep/2008/03/#some-more-updates).
 
 Yeah, I don't know either.
 

@@ -24,11 +24,11 @@ I read a lot of ‘popular maths' books at the time: [Fermat's Last Theorem](htt
 
 I thought that I'd like to do something like that - explain maths-y things in a way that was interesting and accessible to casual readers.
 
-The first blog post was called "How to Weigh the Sun", making use of Newton's law of gravitation, angular momentum, and algebra.
+The first blog post was called ["How to Weigh the Sun"](/philosophicalsheep/2006/10/#how-to-weigh-the-sun), making use of Newton's law of gravitation, angular momentum, and algebra.
 
 The only person who read it (to my knowledge) was my sister. Her comment was along the lines of "you're such a geek". Which is hard to argue.
 
-The second, and last, post on that blog was about houses of cards: how many cards do you need to build a house of a given height, and how high of a house you can build with a standard deck (5 rows).
+The second, and last, post on that blog was about [houses of cards](/philosophicalsheep/2008/11/#house-of-cards): how many cards do you need to build a house of a given height, and how high of a house you can build with a standard deck (5 rows).
 
 The post ended
 

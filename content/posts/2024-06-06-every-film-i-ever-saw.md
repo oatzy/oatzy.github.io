@@ -169,11 +169,11 @@ Side note: one set of tweets shows me starting to watch [Michael Bay's Transform
 
 # MySpace
 
-Before twitter, I had a MySpace blog, and from 2007-2008 I updated it almost daily.
+Before twitter, I had a [MySpace blog](/philosophicalsheep), and from 2007-2008 I updated it almost daily.
 
 In a way, the blog was like a proto-twitter, in that it was a collection of disconnected thoughts, autobiography, and random quotes and song lyrics.
 
-I kept a backup of all my posts when MySpace went out of fashion; the live blog no longer exists.
+I kept a backup of all my posts when MySpace went out of fashion; the original blog no longer exists.
 
 So I fetched the backup and, as with the tweets, grepped for pertinent words
 
@@ -193,14 +193,16 @@ So I fetched the backup and, as with the tweets, grepped for pertinent words
     'Edward Scissorhand', 'Charlie's Angels', 'Secretary', the back end of Napolean 'Dynamite', 'Charlie and the Chocolate Factory', 'Constantine', 'Dodge Ball'...
     can't think of any others off the top of my head.
 ```
+[[source](/philosophicalsheep/2007/08/#another-chapter-of-my-pathetic-life)]
 
 Frustratingly, a few time I mention going to the cinema, without saying which film I saw
 
 ```
 I went to the movies. But I don't need to tell you about that, 'cause most of my 'core' readers were there.
 ```
+[[source](/philosophicalsheep/2007/08/#today)]
 
-[Reading back over those blogs, I was surprised by how often I wrote about getting drunk. Ah, to be 18 again.]
+[Reading back over those blogs, I was surprised by how often I wrote about [getting drunk](/philosophicalsheep/2007/08/#to-the-best-of-my-recollection). Ah, to be 18 again.]
 
 # Memory?
 

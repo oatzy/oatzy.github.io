@@ -18,7 +18,7 @@ blogger_orig_url: https://oatzy.blogspot.com/2011/08/quick-look-dont-blink.html
 
 "*..Don't even blink. Blink, and you're dead!*" threatened the frustrated photographer, following a fifth failed photo..
 
-No, this isn't a [Doctor Who](http://en.wikipedia.org/wiki/Blink_%28Doctor_Who%29) thing (sorry). No, this is based on another lost article I read a while back:
+No, this isn't a [Doctor Who](http://en.wikipedia.org/wiki/Blink_%28Doctor_Who%29) thing (sorry). No, this is based on another lost article I read [a while back](/philosophicalsheep/2007/07/#18-year-old-male-seeks-tall-thin-circus-clown-with-a-love-of):
 
 **<em>How many photos do you have to take in order to get at least one where no one's blinking?</em>**
 
