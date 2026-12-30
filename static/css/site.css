@@ -33,6 +33,9 @@ a:hover { text-decoration-thickness: 2px; }
 /* Text */
 h1, h2, h3, h4 { font-family: var(--sans); line-height: 1.25; color: #222; }
 h1 { font-size: 1.8rem; margin: 0 0 .25rem; }
+.heading-link { color: var(--muted); text-decoration: none; }
+.heading-link::after { content: "#"; }
+@media (hover: hover) { :is(h1, h2, h3, h4, h5, h6):not(:hover) > .heading-link:not(:focus) { opacity: 0; } }
 blockquote { margin: 1rem 0; padding: 0 1rem; border-left: 3px solid var(--rule); color: #555; }
 hr { border: 0; border-top: 1px solid var(--rule); }
 table { border-collapse: collapse; margin: 1rem 0; display: block; overflow-x: auto; }
