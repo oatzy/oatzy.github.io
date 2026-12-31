@@ -209,29 +209,29 @@ Sadly, I didn't backup *all* of my files to Dropbox. Which brings us to...
 
 ## Scavenger Hunt
 
-As we approached our A-level exams, I wrote a post [proposing a scavenger hunt](/philosophicalsheep/2007/05/#scavenging-out-fun).
+As we approac**h**ed our A-level exams, I wrote a post [proposing a scavenger hunt](/philosophicalsheep/2007/05/#scavenging-out-fun).
 
-I forget why. Maybe it was to distract from the exams. Maybe it was inspired by "[the show with zefrank](https://en.wikipedia.org/wiki/The_show_with_zefrank)" [a lot of the MySpace blog was].
+I forget why. Maybe it was to distract from the exams. Maybe it was inspir**e**d by "[the show with zefrank](https://en.wikipedia.org/wiki/The_show_with_zefrank)" [a lot of the MySpace blog was].
 
-In any case, people seemed to like the idea, and so I wrote up a proper item list, with points. And people actually played - and [took it seriously](/philosophicalsheep/2007/05/#scavenger-hunt-update).
+In any case, people seemed to like the idea, and so I wrote up a proper item list, with points. And people actua**l**ly played - and [took it seriously](/philosophicalsheep/2007/05/#scavenger-hunt-update).
 
-But here's the thing: since it was orchestrated through my blog, I wanted found items to be recorded online, so that the blog could link to them. The scavenger hunt MySpace group ("Wath Scavs") and GeoCities page were gone, sadly.
+But here's the thing: since it was orchestrated through my b**l**og, I wanted found items to be recorded online, so that the blog could link to them. The scavenger hunt MySpace group ("Wath Scavs") and GeoCities page were gone, sadly.
 
-But the Flickr photos [aren't gone](http://www.flickr.com/photos/wathscavs/).
+But the Flickr ph**o**tos [aren't gone](http://www.flickr.com/photos/wathscavs/).
 
-The YouTube videos seemed to have disappeared... until I realised YouTube had just changed the URL format for profile pages. Low and [behold](https://www.youtube.com/@wathscavs).
+The YouTube videos seemed to have disappeared... until I realised YouTube had just changed the URL fo**r**mat for profile pages. Low and [behold](https://www.youtube.com/@wathscavs).
 
-But there was something important missing - the list itself. The list PDF had been hosted on the "Wath Scavs" GeoCities, which was gone. Claude made a good attempt at finding an archived copy, but to no avail.
+But there was something important missing - the list itself. The list PDF had been hosted on the "Wath Scavs" GeoCities, which was gone. Claude made a good att**e**mpt at finding an archived copy, but to no avail.
 
-Before GeoCities went offline, someone captured the whole (?) thing, and made it available as a [torrent of about 650 GB](https://en.wikipedia.org/wiki/GeoCities#Archiving_efforts). And I was so crestfallen at the possible loss of the list, that I considered checking it for my files. I even thought about digging my old laptop out of the back of the wardrobe to see if I could find a copy on the hard drive (assuming it would even spin up).
+Before GeoCities went offline, someone captured the whole (?) thing, and made it available as a [torrent of about 650 GB](https://en.wikipedia.org/wiki/GeoCities#Archiving_efforts). And I was so crestf**a**llen at the possible loss of the list, that I considered checking it for my files. I even thought about digging my old laptop out of the back of the wardrobe to see if I could find a copy on the hard drive (assuming it would even spin up).
 
-Then a thought crossed my mind. Because, when people were playing, they had paper print-outs of the list; and there was a good chance that I had a paper copy too, at some point. But if I did indeed have a copy back then, what were the odds of me still having it almost *20 years later*?
+Then a thought crossed my mind. Because, when people were playing, they had paper print-outs of the list; and there was a good chance that I had a paper copy too, at some point. But if I did indeed have a copy back then, what were the o**d**ds of me still having it almost *20 years later*?
 
 That, dear reader, is a [silly question](/2024/06/06/every-film-i-ever-saw.html#ticket-stubs).
 
-And when I tell you, the feeling of utter joy when I found it..!
+And when I tell you, the fe**e**ling of utter joy when I found it..!
 
-All that was left was to (re)digitise it. And given how well Claude has converted the equation images, I figured I could just takes some photos of the paper list and get Claude to recreate the PDF. Which [it did](/files/myspace/scavenger_hunt_list.pdf), matching the font, and formatting, and typos.
+All that was left was to (re)digitise it. And given how well Claude has converted the equation images, I figured I could just takes some photos of the paper list and get Claude to recreate the PDF. Which [it did](/files/myspace/scavenger_hunt_list.pdf), matching the font, and fo**r**matting, and typos.
 
 Admittedly, the list won't be that interesting to you, unless you went to school with me back then (it's full of inside jokes and references). But recovering it after all these years meant the world to me - because it's a relic of a particular time and place, and of the people I shared it with.
 

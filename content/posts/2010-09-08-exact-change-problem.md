@@ -67,7 +67,7 @@ But one other thing I should perhaps mention, is that the change needn't all be 
 
 Of course, I could just give the smallest amount I have exceeding £1.30. But that would mean giving away money unnecessarily. Or, you know, I could ask a cashier kindly to change the money for me..\. I dunno.
 
-[*[Follow Up](http://blogs.myspace.com/index.cfm?fuseaction=blog.viewcustom&friendId=130305886&blogId=437507122&swapped=true)*]
+[*[Follow Up](/philosophicalsheep/2008/10/#pimp-my-change-updates-and-more)*]
 
 Firstly, if you're on campus, a quick and dirty solution to the change problem is to go to *CostCutter* and buy a *Ginsters* Tortilla Wrap [your choice of filling] at a cost of £3.19. A total rip-off, I know.
 

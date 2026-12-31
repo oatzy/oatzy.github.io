@@ -29,7 +29,7 @@ So because I like to try and explain things - and like the sound of my own blog 
 
 Time was, I had - at least what seemed like - legitimate reasons for disliking Apple, and iPods, and so on; their extortionate prices, the more obnoxious of the fanboys/girls, Steve Jobs' dickishness, and the fact that Apple products are treated as if they're some form of perfection that we should all be aspiring to..\. But that's beside the point.
 
-Eventually it came to be that I was well known for my general dislike, to the point where people would (and still do) say thing like "*if you get an iPhone, Chris will disown you*". And was at one point mocked when [I said](http://www.myspace.com/philosophicalsheep/blog/282417982),
+Eventually it came to be that I was well known for my general dislike, to the point where people would (and still do) say thing like "*if you get an iPhone, Chris will disown you*". And was at one point mocked when [I said](/philosophicalsheep/2007/06/#something-for-the-weekend),
 
 "*Today sees the release of the iPhone in American, and despite the arguments we had over at Andrews blog, I really would like one. It's just so smooth and shiney [sic].*"
 
