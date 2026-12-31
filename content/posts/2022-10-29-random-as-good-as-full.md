@@ -42,9 +42,7 @@ So if we have `U` tasks of unknown state, and we take one at random, the probabi
 
 So in each refresh, we expect the number of complete tasks to increase as
 
-```python
-C' = k * R(t) / U(t)
-```
+$$ C' = k \cdot \frac{R(t)}{U(t)} $$
 
 The `(t)` is because these are functions which vary over time
 
@@ -52,21 +50,15 @@ What are `R` and `U`?
 
 Well `U` is the total number of tasks `N` minus the number of tasks which are completed `C`
 
-```python
-U(t) = N - C(t)
-```
+$$ U(t) = N - C(t) $$
 
 `R` is the number of tasks which have run up to that point, minus the number of those which have been marked as completed. If we assume a constant task throughput as previously mentioned (`n`)
 
-```python
-R(t) = n*t - C(t)
-```
+$$ R(t) = n \cdot t - C(t) $$
 
 Combining these 3 equations, we get
 
-```python
-C' = k * (n*t - C)/(N - C)
-```
+$$ C' = k \cdot \frac{n \cdot t - C}{N - C} $$
 
 What now?
 
@@ -74,9 +66,7 @@ Well, the refresh is operation complete when all the tasks have run and been ref
 
 Substituting that into the above equation and doing a little algebraic slight of hand, we get
 
-```python
-t = N / n
-```
+$$ t = \frac{N}{n} $$
 
 which is the time at which we expect the refresh operation to complete.
 
@@ -108,7 +98,7 @@ The fact that it works as well as refreshing all - proved, mathematically - is n
 
 We are working on a replacement for our ‘job engine’, which may make all this moot. But for a stopgap, it’ll do for me.
 
-Also, apologies for the code-block equations. I can’t figure how to get mathjax working 😕
+~~Also, apologies for the code-block equations. I can’t figure how to get mathjax working 😕~~ [MathJax is working!]
 
 
 Chris.

@@ -53,11 +53,11 @@ So, the probability of winning at all, in any round, is the sum of the probabili
 p = p(1) + p(2) + p(3) + ... p(i) + ... + p(inf)
 ```
 
-![1 in 5 probability](/assets/probability/1in5-total.png)
+$$ \begin{aligned} p &= \frac{1}{6} + (\frac{1}{6})^2 + (\frac{1}{6})^3 + \ldots \\ &= \sum_{i=1}^{\infty} (\frac{1}{6})^i \end{aligned} $$
 
 This a a [geometric series](https://en.wikipedia.org/wiki/Geometric_series), for which there's a simple formula
 
-![sum of powers](/assets/probability/sum-of-powers.png)
+$$ \sum_{i=1}^{\infty} x^i = \frac{x}{1-x} $$
 
 And substituting `x = 1/6` we get... `p = 1/5`
 
@@ -86,7 +86,7 @@ The probability is calculated the same as before
 
 Adding up, this time, we have
 
-![1 in 4 probability](/assets/probability/1in4-total.png)
+$$ \begin{aligned} p &= \frac{1}{6} + \frac{1}{6}(\frac{1}{3}) + \frac{1}{6}(\frac{1}{3})^2 + \ldots \\ &= \frac{1}{6} \sum_{i=0}^{\infty} (\frac{1}{3})^i \\ &= \frac{1}{6} \left( \frac{1}{(1-\frac{1}{3})} \right) = \frac{1}{6}(\frac{3}{2}) = \frac{1}{4} \end{aligned} $$
 
 Just like we wanted.
 
@@ -100,11 +100,11 @@ Suppose we have a dice with `N` sides, and we want to roll for a `1/r` probabili
 
 Probability of a re-roll is
 
-![re-roll probability](/assets/probability/q-reroll.png)
+$$ q = \frac{N-r}{N} $$
 
 And following through the same logic as before
 
-![1 in N proof](/assets/probability/1inN-proof.png)
+$$ \begin{aligned} p &= \frac{1}{N} + \frac{1}{N}q + \frac{1}{N}q^2 + \ldots \\ &= \frac{1}{N} \sum_{i=0}^{\infty} q^i \\ &= \frac{1}{N} \left( \frac{1}{1-q} \right) \\ &= \frac{1}{N} \left( \frac{1}{1-\frac{N-r}{N}} \right) \\ &= \frac{1}{N} \frac{N}{r} = \frac{1}{r} \end{aligned} $$
 
 QED
 
@@ -184,7 +184,7 @@ Now
 
 You should know the words by now
 
-![2 in 5 probability](/assets/probability/2in5-total.png)
+$$ \begin{aligned} p &= \frac{1}{3} + \frac{1}{3}(\frac{1}{6}) + \frac{1}{3}(\frac{1}{6})^2 + \ldots \\ &= \frac{1}{3} \sum_{i=0}^{\infty} (\frac{1}{6})^i \\ &= \frac{1}{3} \left( \frac{1}{(1-\frac{1}{6})} \right) = \frac{1}{3}(\frac{6}{5}) = \frac{2}{5} \end{aligned} $$
 
 Likewise, if we have an N sided dice and want probability `p = a/b`, where integers `0 <= a < b <= N`
 
@@ -192,7 +192,7 @@ The probability of winning on the first roll is `a/N` and the probability of a r
 
 So the total probability of winning is
 
-![rational probability proof](/assets/probability/ainb-proof.png)
+$$ \begin{aligned} p &= \frac{a}{N} + \frac{a}{N}q + \frac{a}{N}q^2 + \ldots \\ &= \frac{a}{N} \sum_{i=0}^{\infty} q^i \\ &= \frac{a}{N} \frac{1}{(1-q)} \\ &= \frac{a}{N} \left( \frac{1}{1-\frac{N-b}{N}} \right) = \frac{a}{N} \frac{N}{b} \\ &= \frac{a}{b} \end{aligned} $$
 
 QED again.
 
@@ -219,7 +219,7 @@ For example, suppose we did the following
 
 The probability is then
 
-![1 in pi probability](/assets/probability/1inpi-partial.png)
+$$ \begin{aligned} p &= \frac{1}{6} + \frac{5}{6}(\frac{1}{6}) + \frac{2}{6}(\frac{1}{6})^2 + \ldots \\ &= 1 \times (\frac{1}{6}) + 5 \times (\frac{1}{6})^2 + 2 \times (\frac{1}{6})^3 + \ldots \end{aligned} $$
 
 And we can see this inching upwards
 
@@ -239,7 +239,7 @@ We can generalise this approach like so -- we have an N sided dice, and to win o
 
 The total probability of winning is then
 
-![base N probability](/assets/probability/baseN-prob.png)
+$$ \begin{aligned} p &= a_1(\frac{1}{N}) + a_2(\frac{1}{N})^2 + a_3(\frac{1}{N})^3 + \ldots \\ &= \sum_{i=1}^{\infty} a_i(\frac{1}{N})^i \end{aligned} $$
 
 And what we're describing here is actually the base-N representation of `p`. It's correct by construction, so no proof required.
 
