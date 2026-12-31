@@ -19,7 +19,7 @@ It is a migration/continuation of my old [blogspot blog](http://oatzy.blogspot.c
 
 I have not and will never use AI to write or edit the contents of my posts.
 
-Claude Opus 5.5 was used to help with the set up and migration of the blog from blogspot.
+Claude Opus 5.5 was used to help with the [set up and migration](/2026/12/30/fixing-the-blog-and-digital-archaeology.html) of the blog from blogspot.
 
 I may write about projects which make use of AI.
 

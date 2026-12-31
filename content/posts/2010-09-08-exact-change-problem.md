@@ -17,7 +17,7 @@ blogger_id: tag:blogger.com,1999:blog-14769935.post-1292374110590965044
 blogger_orig_url: https://oatzy.blogspot.com/2010/09/exact-change-problem.html
 ---
 
-[*Reblog: Originally titled '[Pimp My Change](http://blogs.myspace.com/index.cfm?fuseaction=blog.viewcustom&friendId=130305886&blogId=437352124&swapped=true)'*]
+[*Reblog: Originally titled '[Pimp My Change](/philosophicalsheep/2008/10/#t-is-an-old-problem)'*]
 
 There's an old problem in discrete mathematics, known as the [Subset Sum Problem](http://en.wikipedia.org/wiki/Subset_sum_problem) which goes as follows:
 
