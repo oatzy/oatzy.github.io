@@ -22,9 +22,7 @@ For this, we assume a 0.5 contact rate - that is, a person in contact with an in
 
 In the diagrams, then, red circle means infected; orange circle means exposed and able to catch the infection; blue circle means recovered and not able to catch the infection again. White circles are susceptible to infection, but not exposed to it.
 
-<object height="266" id="BLOG_video-18fb47020ebedb54" class="BLOG_video_class" contentid="18fb47020ebedb54" width="320">
-
-</object>
+<video controls preload="metadata" width="480" height="360" src="/images/spread-through-network/spread-through-network.mp4" aria-label="Animation of an infection spreading through the network"></video>
 
 So in this case, that all important central connector gets infected (eventually) and as a result, 73% of the total network gets infected.
 
